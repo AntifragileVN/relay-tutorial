@@ -1,4 +1,5 @@
 import * as React from "react";
+import Sidebar from "./Sidebar";
 import RelayEnvironment from "../relay/RelayEnvironment";
 import Newsfeed from "./Newsfeed";
 import LoadingSpinner from "./LoadingSpinner";
@@ -15,6 +16,7 @@ export default function App(): React.ReactElement {
       >
         <div className="app">
           <Newsfeed />
+          <Sidebar />
         </div>
       </React.Suspense>
     </RelayEnvironment>
